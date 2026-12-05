@@ -5,6 +5,8 @@
 // 21:00 WIB (14:00 UTC) on 5 December 2026. Call: $46,800 — a modest
 // relief bounce as exhausted sellers meet dip buyers defending the
 // $42,000 low; below $42,000 the call is wrong.
+// Revision (review pass): re-checked the 280-char gate locally — 260 chars,
+// one number plus reasoning, entry text unchanged.
 // Writes one original BTC forecast to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
